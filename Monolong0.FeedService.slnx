@@ -2,4 +2,6 @@
   <Project Path="src\Application\Application.csproj" Type="Classic C#" />
   <Project Path="src\Infrastructure\Infrastructure.csproj" Type="Classic C#" />
   <Project Path="src\Monoling0.FeedService\Monoling0.FeedService.csproj" Type="Classic C#" />
+  <Project Path="src\Presentation\Gprc\Gprc.csproj" Type="Classic C#" />
+  <Project Path="src\Presentation\Kafka\Kafka.csproj" Type="Classic C#" />
 </Solution>

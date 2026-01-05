@@ -7,6 +7,7 @@
     </PropertyGroup>
 
     <ItemGroup>
+      <Folder Include="Kafka\" />
       <Folder Include="Persistence\Migrations\" />
       <Folder Include="Persistence\Options\Postgres\" />
       <Folder Include="Persistence\Repositories\Postgres\" />
